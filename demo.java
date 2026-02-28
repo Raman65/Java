@@ -12,7 +12,7 @@ class demo {
 
     StringBuffer sb2 = new StringBuffer("Hello, World!");
     sb2.append(" Welcome to Java programming.");
-    System.out.println(sb2);
+    System.out.println(sb2);   
     System.out.println(sb2.reverse());
     System.out.println(sb2);
   }
